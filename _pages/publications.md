@@ -3,6 +3,9 @@ title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
+- **FedEL++: Efficient Federated Learning for Heterogeneous Clients**. [[PDF]]() <br />
+  **Letian Zhang**, Jieming Bian, Lei wang, Jie Xu <br />
+  IEEE Transactions on Mobile Computing, 2027. <br />
 
 - **Breaking the Structural Identity: Personalized Federated LoRA Fine-tuning under Rank Heterogeneity**. [[PDF]](https://arxiv.org/abs/2609.00632)<br />
   Lei Wang, Jieming Bian, **Letian Zhang**, Jie Xu <br />
