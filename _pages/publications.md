@@ -3,6 +3,11 @@ title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
+- **Joint Layer Placement and Pipeline Speculative Decoding for Collaborative Edge LLM Inference**. <br />
+  Yuxuan Xie, **Letian Zhang**，Wenwei Zhao，Zhuo Lu, Jie Xu <br />
+  IEEE International Conference on Computer Communications (INFOCOM), 2027. <br />
+  **Accept rate: (400/2388 = 16.75%)**
+  
 - **FedEL++: Efficient Federated Learning for Heterogeneous Clients**. [[PDF]]() <br />
   **Letian Zhang**, Jieming Bian, Lei wang, Jie Xu <br />
   IEEE Transactions on Mobile Computing, 2027. <br />
