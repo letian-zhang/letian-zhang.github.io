@@ -24,7 +24,7 @@ author_profile: true
 - **FedTreeLoRA: Reconciling Statistical and Functional Heterogeneity in Federated LoRA Fine-Tuning**.[[PDF]](https://arxiv.org/abs/2603.13282), [[Code]]<br />
   Jieming Bian, Lei Wang, **Letian Zhang**, Jie Xu <br />
   Forty-Third International Conference on Machine Learning (ICML), 2026. <br />
-  **Accept rate: (6,352/23,918 = 26.6%)**
+  **Accept rate: (6352/23918 = 26.6%)**
 
 - **Ripple-Inspired In-Context Learning for Radio Map Estimation**. [[PDF]]() <br />
   Yuanzhe Peng, **Letian Zhang**, Jie Xu <br />
@@ -33,7 +33,7 @@ author_profile: true
 - **FedALT: Federated Fine-Tuning through Adaptive Local Training with Rest-of-World LoRA**. [[PDF]](https://arxiv.org/abs/2503.11880), [[Code]](https://github.com/jmbian/FedALT) <br />
   Jieming Bian, Lei Wang, **Letian Zhang**, Jie Xu <br />
   The Fortieth AAAI Conference on Artificial Intelligence, (**AAAI**), 2026. <br />
-  **Accept rate: (4,167/23,680 = 17.6%)**
+  **Accept rate: (4167/23680 = 17.6%)**
 
 - **Learning the Optimal Path and DNN Partition for Collaborative Edge Inference**. [[PDF]](https://ieeexplore.ieee.org/document/11141772) <br />
   Yin Huang, **Letian Zhang**, Jie Xu <br />
@@ -42,14 +42,17 @@ author_profile: true
 - **FedEL: Federated Elastic Learning for Heterogeneous Devices**. [[PDF]](https://arxiv.org/abs/2509.16902) <br />
   **Letian Zhang**, Bo Chen, Jieming Bian, Lei wang, Jie Xu <br />
   The Thirty-Ninth Annual Conference on Neural Information Processing Systems (**NeurIPS**), 2025. <br />
+  **Accept rate: (5290/21575 = 24.52%)**
   
 - **Adaptive LoRA Experts Allocation and Selection for Federated Fine-Tuning**. [[PDF]](https://arxiv.org/abs/2509.15087), [[Code]](https://github.com/lei-wang-link/FedLEASE) <br />
   Lei Wang, Jieming Bian, **Letian Zhang**, Jie Xu <br />
   The Thirty-Ninth Annual Conference on Neural Information Processing Systems (**NeurIPS**), 2025. <br />
+  **Accept rate: (5290/21575 = 24.52%)**
 
 - **LoRA-FAIR: Federated LoRA Fine-Tuning with Aggregation and Initialization Refinement**. [[PDF]](https://arxiv.org/pdf/2411.14961), [[Code]](https://github.com/jmbian/LoRA-FAIR) <br />
   Jieming Bian, Lei Wang, **Letian Zhang**, Jie Xu <br />
   International Conference on Computer Vision, (**ICCV**), 2025. <br />
+  **Accept rate: (2698/11239 = 24.00%)**
   
 - **IL-NeRF: Incremental Learning for Neural Radiance Fields with Camera Pose Alignment**. [[PDF]](https://arxiv.org/abs/2312.05748) <br />
   **Letian Zhang**, Ming Li, Chen Chen, Jie Xu <br />
@@ -58,6 +61,7 @@ author_profile: true
 - **Taming Cross-Domain Representation Variance in Federated Prototype Learning with Heterogeneous Data Domains**. [[PDF]](https://arxiv.org/abs/2403.09048), [[Code]](https://github.com/lei-wang-link/FedPLVM) <br />
   Lei Wang, Jieming Bian, **Letian Zhang**, Chen Chen, Jie Xu <br />
   The Thirty-eighth Annual Conference on Neural Information Processing Systems (**NeurIPS**), 2024. <br />
+  **Accept rate: (4043/15671 = 25.8%)**
   
 - **CrossVision: Real-time On-Camera Video Analysis via Common RoI Load Balancing**. [[PDF]](https://ieeexplore.ieee.org/abstract/document/10202594) <br />
   **Letian Zhang**, Linqi Song, Zhuo Lu, Jie Xu <br />
