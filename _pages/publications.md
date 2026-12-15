@@ -15,6 +15,7 @@ author_profile: true
 - **Breaking the Structural Identity: Personalized Federated LoRA Fine-tuning under Rank Heterogeneity**. [[PDF]](https://arxiv.org/abs/2609.00632)<br />
   Lei Wang, Jieming Bian, **Letian Zhang**, Jie Xu <br />
   The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP), 2026. <br />
+  **Accept rate: (2533/17669 = 14.3%)**
 
 - **Importance-aware Resource Allocation for Collaborative Task-Oriented Semantic Communication**. [[PDF]](https://arxiv.org/abs/2606.29052)<br />
   Kaiyi Lei, Yuanzhe Peng, **Letian Zhang**, Jie Xu <br />
@@ -23,6 +24,7 @@ author_profile: true
 - **FedTreeLoRA: Reconciling Statistical and Functional Heterogeneity in Federated LoRA Fine-Tuning**.[[PDF]](https://arxiv.org/abs/2603.13282), [[Code]]<br />
   Jieming Bian, Lei Wang, **Letian Zhang**, Jie Xu <br />
   Forty-Third International Conference on Machine Learning (ICML), 2026. <br />
+  **Accept rate: (6,352/23,918 = 26.6%)**
 
 - **Ripple-Inspired In-Context Learning for Radio Map Estimation**. [[PDF]]() <br />
   Yuanzhe Peng, **Letian Zhang**, Jie Xu <br />
@@ -31,6 +33,7 @@ author_profile: true
 - **FedALT: Federated Fine-Tuning through Adaptive Local Training with Rest-of-World LoRA**. [[PDF]](https://arxiv.org/abs/2503.11880), [[Code]](https://github.com/jmbian/FedALT) <br />
   Jieming Bian, Lei Wang, **Letian Zhang**, Jie Xu <br />
   The Fortieth AAAI Conference on Artificial Intelligence, (**AAAI**), 2026. <br />
+  **Accept rate: (4,167/23,680 = 17.6%)**
 
 - **Learning the Optimal Path and DNN Partition for Collaborative Edge Inference**. [[PDF]](https://ieeexplore.ieee.org/document/11141772) <br />
   Yin Huang, **Letian Zhang**, Jie Xu <br />
